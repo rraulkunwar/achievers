@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Insights & Stories – Achiever Groups</title>
+<meta name="description" content="Insights and stories from Achiever Groups on software development, AI, automation, cloud engineering and digital transformation.">
+<link rel="icon" href="img/Achievers.svg" type="image/svg+xml" sizes="any">
+<meta name="theme-color" content="#0b0f17">
+<link rel="canonical" href="https://achievergroups.tech/blogs.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Achiever Groups Nepal">
+<meta property="og:title" content="Insights &amp; Stories – Achiever Groups">
+<meta property="og:description" content="Insights and stories from Achiever Groups on software development, AI, automation, cloud engineering and digital transformation.">
+<meta property="og:url" content="https://achievergroups.tech/blogs.html">
+<meta name="twitter:card" content="summary">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header>
+    <div class="wrap">
+      <a class="logo" href="index.html" style="display: flex; align-items: center; gap: 10px; text-decoration: none;">
+        <img src="img/Achievers.svg" alt="Achiever Logo" style="height: 28px; width: auto; display: block;">
+        <span>Achiever</span>
+      </a>
+      <div class="ctrl">
+        <button class="ib" id="th" aria-label="Toggle theme">☀</button>
+        <button class="burger" id="bg" aria-label="Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <nav id="nv">
+    <a href="index.html">Home</a>
+    <a href="services.html">Services</a>
+    <a href="blogs.html">Case Studies</a>
+    <a href="careers.html">Careers</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <div class="blog-header">
+    <h1>Insights & Stories</h1>
+    <p>Explore our latest articles on software development, technology, and engineering culture.</p>
+  </div>
+
+  <main class="blog-main-layout">
+    <div class="main-content">
+      <!-- Featured Top Story Banner -->
+      <a href="blog-detail.html?id=software-house-nepal" class="featured-story">
+        <div class="featured-img-placeholder">💻</div>
+        <div class="featured-details">
+          <div>
+            <div class="featured-tag">Software House · Sep 21, 2026</div>
+            <h2 class="featured-title">Choosing A Software House Company In 2026: The Signals That Predict A Successful Project</h2>
+            <p class="featured-desc">How to evaluate a software partner: practical signals, pricing models, pilot structure, and red flags that predict whether an outsourced build actually succeeds.</p>
+          </div>
+          <div class="featured-meta">By Achiever Editorial &nbsp;·&nbsp; September 21, 2026</div>
+        </div>
+      </a>
+
+      <!-- Search Bar -->
+      <div class="search-bar-wrap">
+        <input type="text" class="search-input" placeholder="Search articles..." id="searchInput" />
+      </div>
+
+      <!-- Active Filter Status -->
+      <div class="active-filter-status" id="activeFilterStatus">
+        <span id="filterStatusText">Filtering by: None</span>
+        <button class="clear-filter-btn" id="clearFilterBtn">Clear filter</button>
+      </div>
+
+      <!-- Articles Grid -->
+      <div class="articles-grid" id="articlesGrid">
+        <a href="blog-detail.html?id=delivery-forecasting" class="article-card" data-category="Project Management" data-tags="agile forecasting estimates">
+          <div class="article-card-top">📊</div>
+          <div class="article-card-body">
+            <div>
+              <div class="article-tag">Project Management</div>
+              <h3 class="article-title">Delivery Forecasting In 2026: Why Software Estimates Fail And How Serious Teams Fix Them</h3>
+              <p class="article-desc">Single-number estimates fail because they ignore optimism bias, unknowns, handoff costs, and scope drift.</p>
+            </div>
+            <span class="article-readmore">Read More →</span>
+          </div>
+        </a>
+
+        <a href="blog-detail.html?id=react-state-mgmt" class="article-card" data-category="Frontend Developer" data-tags="react state architecture">
+          <div class="article-card-top">⚛️</div>
+          <div class="article-card-body">
+            <div>
+              <div class="article-tag">Frontend Developer</div>
+              <h3 class="article-title">React State Management In 2026: What Actually Works For Large Applications</h3>
+              <p class="article-desc">Modern state management focuses on colocation, server state caching, and fine-grained reactivity.</p>
+            </div>
+            <span class="article-readmore">Read More →</span>
+          </div>
+        </a>
+
+        <a href="blog-detail.html?id=laravel-performance" class="article-card" data-category="Backend Developer" data-tags="php laravel database">
+          <div class="article-card-top">⚡</div>
+          <div class="article-card-body">
+            <div>
+              <div class="article-tag">Backend Developer</div>
+              <h3 class="article-title">Laravel Performance Optimization In 2026: How To Turn A Slow Application Into A Fast One</h3>
+              <p class="article-desc">Resolving N+1 database queries and implementing Redis caching layers for high-traffic apps.</p>
+            </div>
+            <span class="article-readmore">Read More →</span>
+          </div>
+        </a>
+
+        <a href="blog-detail.html?id=ai-business-guide" class="article-card" data-category="Artificial Intelligence" data-tags="AI adoption automation">
+          <div class="article-card-top">🤖</div>
+          <div class="article-card-body">
+            <div>
+              <div class="article-tag">Artificial Intelligence</div>
+              <h3 class="article-title">Practical AI for Business: Where to Start, What to Automate, and What to Keep Human</h3>
+              <p class="article-desc">How to evaluate AI use cases with clear returns while maintaining oversight and data privacy.</p>
+            </div>
+            <span class="article-readmore">Read More →</span>
+          </div>
+        </a>
+
+        <a href="blog-detail.html?id=cybersecurity-basics" class="article-card" data-category="Cybersecurity" data-tags="security compliance">
+          <div class="article-card-top">🔒</div>
+          <div class="article-card-body">
+            <div>
+              <div class="article-tag">Cybersecurity</div>
+              <h3 class="article-title">Cybersecurity for Growing Businesses: Essential Controls That Reduce Everyday Risk</h3>
+              <p class="article-desc">Practical controls including MFA, least privilege, backup verification, and incident preparedness.</p>
+            </div>
+            <span class="article-readmore">Read More →</span>
+          </div>
+        </a>
+
+        <a href="blog-detail.html?id=cloud-native-apps" class="article-card" data-category="Cloud Engineering" data-tags="cloud infrastructure microservices">
+          <div class="article-card-top">☁️</div>
+          <div class="article-card-body">
+            <div>
+              <div class="article-tag">Cloud Engineering</div>
+              <h3 class="article-title">Cloud-Native Applications Explained: Architecture, Benefits, and Trade-Offs</h3>
+              <p class="article-desc">Understanding managed services, containers, resiliency design, and cloud cost management.</p>
+            </div>
+            <span class="article-readmore">Read More →</span>
+          </div>
+        </a>
+      </div>
+
+      <!-- Pagination -->
+      <div class="pagination-wrap" id="paginationWrap">
+        <span class="page-btn disabled" id="prevBtn">Prev</span>
+        <span class="page-btn active" data-page="1">1</span>
+        <span class="page-btn" data-page="2">2</span>
+        <span class="page-btn" id="nextBtn">Next →</span>
+      </div>
+    </div>
+
+    <!-- Right Sidebar -->
+    <aside class="sidebar">
+      <div class="sidebar-widget">
+        <h3>Recent Posts</h3>
+        <div>
+          <a href="blog-detail.html?id=software-house-nepal" class="recent-list-item">
+            <h4>Choosing A Software House Company In 2026: The Signals That Predict A Successful Project</h4>
+            <div class="recent-list-meta">Software House &nbsp;·&nbsp; Sep 21, 2026</div>
+          </a>
+          <a href="blog-detail.html?id=delivery-forecasting" class="recent-list-item">
+            <h4>Delivery Forecasting In 2026: Why Software Estimates Fail And How Serious Teams Fix Them</h4>
+            <div class="recent-list-meta">Project Management &nbsp;·&nbsp; Sep 21, 2026</div>
+          </a>
+          <a href="blog-detail.html?id=react-state-mgmt" class="recent-list-item">
+            <h4>React State Management In 2026: What Actually Works For Large Applications</h4>
+            <div class="recent-list-meta">Frontend Developer &nbsp;·&nbsp; Sep 17, 2026</div>
+          </a>
+          <a href="blog-detail.html?id=laravel-performance" class="recent-list-item">
+            <h4>Laravel Performance Optimization In 2026: How To Turn A Slow Application Into A Fast One</h4>
+            <div class="recent-list-meta">Backend Developer &nbsp;·&nbsp; Sep 16, 2026</div>
+          </a>
+        </div>
+      </div>
+
+      <div class="sidebar-widget">
+        <h3>Categories</h3>
+        <div class="categories-list" id="categoriesList">
+          <span class="category-item" data-category="Artificial Intelligence"><span>Artificial Intelligence</span><span>(1)</span></span>
+          <span class="category-item" data-category="Backend Developer"><span>Backend Developer</span><span>(1)</span></span>
+          <span class="category-item" data-category="Cloud Engineering"><span>Cloud Engineering</span><span>(1)</span></span>
+          <span class="category-item" data-category="Cybersecurity"><span>Cybersecurity</span><span>(1)</span></span>
+          <span class="category-item" data-category="Frontend Developer"><span>Frontend Developer</span><span>(1)</span></span>
+          <span class="category-item" data-category="Project Management"><span>Project Management</span><span>(1)</span></span>
+        </div>
+      </div>
+
+      <div class="sidebar-widget">
+        <h3>Tags</h3>
+        <div class="tags-wrap" id="tagsWrap">
+          <span class="tag-badge" data-tag="agile">agile</span>
+          <span class="tag-badge" data-tag="AI adoption">AI adoption</span>
+          <span class="tag-badge" data-tag="architecture">architecture</span>
+          <span class="tag-badge" data-tag="automation">automation</span>
+          <span class="tag-badge" data-tag="cloud infrastructure">cloud infrastructure</span>
+          <span class="tag-badge" data-tag="estimates">estimates</span>
+          <span class="tag-badge" data-tag="microservices">microservices</span>
+          <span class="tag-badge" data-tag="react">react</span>
+          <span class="tag-badge" data-tag="security">security</span>
+          <span class="tag-badge" data-tag="state">state</span>
+        </div>
+      </div>
+
+      <div class="sidebar-cta-box">
+        <h3>Ready to Build Your Vision?</h3>
+        <p>Our expert developers are ready to help you tackle your biggest challenges.</p>
+        <a href="contact.html" class="btn-consult">Consult With Us</a>
+      </div>
+    </aside>
+  </main>
+
+  <footer>
+    <div class="wrap">© 2026 Achiever Groups. All rights reserved. | <a href="#" style="text-decoration: underline;">Cookie Policy</a></div>
+  </footer>
+
+  <button class="fab up" id="up" aria-label="Back to top">↑</button>
+
+  <script src="js/blogs.js"></script>
+  <script src="js/chatbot.js"></script>
+</body>
+</html>

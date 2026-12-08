@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Careers – Achiever</title>
+<meta name="description" content="Join Achiever Groups in Kathmandu. See open roles for NestJS, Next.js, React, Java, Node.js, QA and UI/UX and apply online.">
+<link rel="icon" href="img/Achievers.svg" type="image/svg+xml" sizes="any">
+<meta name="theme-color" content="#0b0f17">
+<link rel="canonical" href="https://achievergroups.tech/careers.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Achiever Groups Nepal">
+<meta property="og:title" content="Careers – Achiever">
+<meta property="og:description" content="Join Achiever Groups in Kathmandu. See open roles for NestJS, Next.js, React, Java, Node.js, QA and UI/UX and apply online.">
+<meta property="og:url" content="https://achievergroups.tech/careers.html">
+<meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <a class="logo" href="index.html" style="display: flex; align-items: center; gap: 10px; text-decoration: none;">
+        <img src="img/Achievers.svg" alt="Achiever Logo" style="height: 28px; width: auto; display: block;">
+        <span>Achiever</span>
+      </a>
+      <div class="ctrl">
+        <button class="ib" id="th" aria-label="Toggle theme">☀</button>
+        <button class="burger" id="bg" aria-label="Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+<nav id="nv">
+  <a href="index.html">Home</a>
+  <a href="services.html">Services</a>
+  <a href="index.html#work">Case Studies</a>
+  <a href="index.html#process">How We Work</a>
+  <a href="careers.html">Careers</a>
+  <a href="index.html#faq">FAQ</a>
+  <a href="contact.html">Contact</a>
+</nav>
+
+<main class="wrap">
+  <section class="careers-hero">
+    <h1>Careers at Achiever</h1>
+    <p>Join our team of talented professionals and work on exciting projects with cutting-edge technologies.</p>
+  </section>
+
+  <h2 class="careers-section-title">Open Positions</h2>
+
+  <div class="jobs-grid" id="jobsGrid">
+    <!-- Populated dynamically via JS -->
+  </div>
+</main>
+
+<!-- Job Details & Application Modal -->
+<div class="modal-overlay" id="jobModal">
+  <div class="modal-content">
+    <button class="modal-close" id="modalClose">✕</button>
+    <div class="modal-header-tag">Open Position</div>
+    <h2 class="modal-title" id="modalTitle">Role Title</h2>
+    <div class="modal-meta">
+      <span>💼 Full-time</span>
+      <span>📍 Kathmandu, Nepal</span>
+    </div>
+
+    <div class="modal-body">
+      <h3 class="modal-section-title">About the Role</h3>
+      <p id="modalAbout">Achiever Groups is looking for talented professionals to be a part of our amazing team and company...</p>
+
+      <h3 class="modal-section-title">General Requirements</h3>
+      <ul id="modalGenReq">
+        <li>Able to work at our main office in Kathmandu, Nepal</li>
+        <li>Minimum of Bachelor's or Associate degree (S1 / D3) in IT or related fields</li>
+      </ul>
+
+      <h3 class="modal-section-title">Technical Requirements</h3>
+      <ul id="modalTechReq">
+        <li>Strong professional background in the designated technical stack</li>
+        <li>Excellent analytical, problem-solving, and communication skills</li>
+        <li>Having knowledge or experience with Agile software development method</li>
+      </ul>
+
+      <p style="margin-top:20px; font-size:13px;">Send your resume and portfolio to <span class="modal-email-ref">recruit@achievergroups.tech</span> with the subject matching the position you're applying for.</p>
+
+      <div class="modal-why-box">
+        <h4>Why Join Us?</h4>
+        <ul class="modal-why-list">
+          <li class="modal-why-item">Competitive salary and performance bonuses</li>
+          <li class="modal-why-item">Comprehensive health insurance</li>
+          <li class="modal-why-item">Flexible working hours &amp; hybrid options</li>
+          <li class="modal-why-item">Continuous learning and development programs</li>
+        </ul>
+      </div>
+
+      <div class="apply-box">
+        <h3>Apply for this Position</h3>
+        <form name="job-application" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+          <input type="hidden" name="form-name" value="job-application" />
+          <input type="hidden" name="job" value="" />
+          <p class="hp" aria-hidden="true"><label>Leave this empty: <input name="bot-field" tabindex="-1" autocomplete="off" /></label></p>
+          <div class="form-group">
+            <label class="form-label">Full Name *</label>
+            <input type="text" name="name" class="form-input" placeholder="John Doe" required />
+          </div>
+          <div class="form-group">
+            <label class="form-label">Email Address *</label>
+            <input type="email" name="email" class="form-input" placeholder="john@example.com" required />
+          </div>
+          <div class="form-group">
+            <label class="form-label">Phone Number *</label>
+            <input type="tel" name="phone" class="form-input" placeholder="+977 912 345 6789" required />
+          </div>
+          <div class="form-group">
+            <label class="form-label">Cover Letter</label>
+            <textarea name="cover_letter" class="form-textarea" placeholder="Career at Achiever"></textarea>
+          </div>
+          <div class="form-group">
+            <label class="form-label">CV / Resume (Google Drive Link) *</label>
+            <input type="url" name="resume_link" class="form-input" placeholder="https://drive.google.com/..." required />
+          </div>
+          <button type="submit" class="btn-submit">Submit Application</button>
+          <p class="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer class="footer-extended">
+  <div>© 2026 Achiever Groups. All rights reserved. | <a href="#" style="text-decoration: underline;">Cookie Policy</a></div>
+  <p>A leading software house in Indonesia, delivering high-performance enterprise applications and programmer outsourcing for global businesses.</p>
+  <div style="font-weight:600;">A Member of WGS</div>
+  <div class="socials">
+    <a href="https://www.linkedin.com/company/achiever-groups-nepal/home/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">in</a>
+  </div>
+</footer>
+
+<button class="fab up" id="up" aria-label="Back to top">↑</button>
+
+<script src="js/careers.js"></script>
+<script src="js/forms.js"></script>
+<script src="js/chatbot.js"></script>
+</body>
+</html>
